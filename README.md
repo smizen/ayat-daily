@@ -1,12 +1,12 @@
 # Ayat Daily — Support & Legal Pages (`آيات القرآن كل يوم`)
 
-Static public pages for **Ayat Daily** (App Store Connect & TestFlight), hosted via **GitHub Pages**.
+Static public pages for **Ayat Daily** (App Store Connect & TestFlight), hosted via **GitHub Pages** on custom domain `ayat-daily.devcraft-solutions.org`.
 
-## URLs (once GitHub Pages is enabled on `main` / root)
+## App Store Connect URLs
 
-- **Marketing / Home URL:** `https://smizen.github.io/ayat-daily/`
-- **Support URL:** `https://smizen.github.io/ayat-daily/support.html`
-- **Privacy Policy URL:** `https://smizen.github.io/ayat-daily/privacy.html`
-- **Terms of Use URL:** `https://smizen.github.io/ayat-daily/terms.html`
+- **Marketing / Home URL:** `https://ayat-daily.devcraft-solutions.org/`
+- **Support URL:** `https://ayat-daily.devcraft-solutions.org/support.html`
+- **Privacy Policy URL:** `https://ayat-daily.devcraft-solutions.org/privacy.html`
+- **Terms of Use URL:** `https://ayat-daily.devcraft-solutions.org/terms.html`
 
 Contact: `contact@devcraft-solutions.org` · Publisher: **DevCraft Solutions**
